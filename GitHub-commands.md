@@ -1,5 +1,3 @@
-# GitHub Commands
-
 ## Cloning a repository
 ```
 git clone https://github.com/onkarsalvi7/Machine_learning_codes.git
